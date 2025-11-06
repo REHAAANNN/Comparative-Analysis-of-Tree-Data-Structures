@@ -6,16 +6,7 @@ A comprehensive study and implementation of various tree data structures to comp
 
 This project analyzes and compares different types of tree data structures commonly used in computer science, including Binary Trees, Binary Search Trees (BST), AVL Trees, B-Trees, and B+ Trees. The goal is to provide a clear understanding of their operations, performance characteristics, and optimal use cases.
 
-##  Team Information
 
-**Team Name:** DYNAMIC PROGRAMMERS
-
-| Role | Name | Student ID | Email |
-|------|------|------------|-------|
-| Team Lead | Nikita Gupta | 230122795 | NIKITAGUPTA.230122795@gehu.ac.in |
-| Member | Rehan Ahmed | 23011698 | REHANAHMED.23011698@gehu.ac.in |
-| Member | Karan Bisht | 23011355 | KARANBISHT.23011355@gehu.ac.in |
-| Member | Sandhya Pant | 240122151 | SANDHYAPANT.240122151@gehu.ac.in |
 
 ##  Features
 
